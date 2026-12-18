@@ -11,7 +11,7 @@ import {
   PageHeader,
   PageHeaderContent,
   PageTitle,
-} from "@/components/page-container";
+} from "@/components/ui/page-container";
 import { db } from "@/db";
 import { appointmentsTable, doctorsTable, patientsTable } from "@/db/schema";
 import { auth } from "@/lib/auth";
