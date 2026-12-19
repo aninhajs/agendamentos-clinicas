@@ -1,10 +1,5 @@
-import { Button } from "@/components/ui/button";
-const HomePage = () => {
-  return (
-    <div>
-      <Button>Click Aqui</Button>
-    </div>
-  );
-};
+import { redirect } from "next/navigation";
 
-export default HomePage;
+export default function HomePage() {
+  redirect("/authentication");
+}
