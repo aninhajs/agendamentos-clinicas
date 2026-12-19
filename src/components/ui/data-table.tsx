@@ -1,7 +1,7 @@
 "use client";
 
+import type { ColumnDef } from "@tanstack/react-table";
 import {
-  ColumnDef,
   flexRender,
   getCoreRowModel,
   useReactTable,
@@ -12,7 +12,6 @@ import {
   TableBody,
   TableCell,
   TableHead,
-  TableFooter,
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
